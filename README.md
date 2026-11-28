@@ -29,7 +29,7 @@ Actively contributing to the technology community through continuous learning, o
  
 ### 🛠️ Tech Stack
 - 💻 Linux Systems Administration
-- ☁️ Amazon Web Services (AWS)
+- ☁️ Amazon Web Services (AWS) & Devops
 - 🔧 Infrastructure & Cloud Operations
 - 🤖 AI Ops & Agentic Automation
 - ⚙️ n8n Workflow Orchestration
