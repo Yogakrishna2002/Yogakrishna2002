@@ -82,7 +82,7 @@ Actively contributing to the technology community through continuous learning, o
   <p align="left">
   <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="Jira" width="40" height="40"/>
   <a href="https://prometheus.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="40" height="40"/>
-  <a href="https://www.claris.com/filemaker/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/filemaker/000000" alt="Claris FileMaker" width="40" height="40"/>
+  <a href="https://www.claris.com/filemaker/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Claris-FileMaker-009B77?style=for-the-badge" alt="Claris FileMaker"/></a>
   <a href="https://n8n.io/" target="_blank" rel="noreferrer"><img src="https://avatars.githubusercontent.com/u/45487711" alt="n8n" width="40" height="40"/></a>
 </p>
 
