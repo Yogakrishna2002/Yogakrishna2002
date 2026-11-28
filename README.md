@@ -18,18 +18,15 @@
 
 ### 💡 About Me
 
-Infrastructure Intern with hands-on experience in Linux systems
-administration, VM lifecycle management, and hybrid cloud operations
-across on-premise and AWS environments — covering provisioning,
-monitoring, backup, and security hardening.
+DevOps Engineer at E2 Consulting, specializing in cloud infrastructure, DevOps engineering, CI/CD automation, and infrastructure operations.
 
-Actively building in AI Ops and Agentic Automation, designing
-intelligent event-driven workflows using n8n to automate operational
-tasks and bring AI-driven decision-making into infrastructure operations.
+Focused on designing, managing, and optimizing reliable cloud environments, streamlining deployment workflows, and improving infrastructure efficiency, security, and operational reliability.
 
-Passionate about the convergence of DevOps, Cloud, and Intelligent
-Automation — working towards scalable, AI-augmented infrastructure systems.
+Experienced in workflow automation and infrastructure management, with an interest in AI-driven operations and intelligent automation.
 
+Actively contributing to the technology community through continuous learning, open-source development, and technical knowledge sharing.
+
+ 
 ### 🛠️ Tech Stack
 - 💻 Linux Systems Administration
 - ☁️ Amazon Web Services (AWS)
