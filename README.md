@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Yogakrishna N</h1>
-<h3 align="center">Linux Systems & Cloud Operations Intern | AWS & Hybrid Infrastructure
+<h3 align="center">Linux Systems & Cloud Operations | AWS & Hybrid Infrastructure
 | DevOps | AI Ops & Agentic Automation | n8n Workflow Orchestration</h3>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <br/>
   🤖 AI Ops & Agentic Automation | ⚙️ n8n Workflow Orchestration
   <br/>
-  📍 Chennai, India | 🔎 Open to Entry-Level Opportunities
+  📍 Chennai, India |
 </p>
 
 <p align="center">
@@ -34,8 +34,7 @@ Actively contributing to the technology community through continuous learning, o
 - 🤖 AI Ops & Agentic Automation
 - ⚙️ n8n Workflow Orchestration
 
-💼 Open to internship and entry-level roles in
-| Cloud | DevOps | AI Ops | Infrastructure |
+
 ---
 
 
